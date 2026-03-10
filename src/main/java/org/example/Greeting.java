@@ -8,7 +8,7 @@ public class Greeting implements Speaking{
 
   public String sayHelloJapanese(String name){
     return  "こんにちは," + name + "!";
-  };
+  }
 
   @Override
   public String say(String message) {
